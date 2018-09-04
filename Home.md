@@ -2,5 +2,5 @@ Welcome to the MortalNote wiki!
 
 + [MVP list](mvp-list)
 + [Database Schema](database-schema)
-+ [Routes](routes)
++ [Frontend Routes and Components](routes)
 + [Sample State](sample-state)
