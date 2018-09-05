@@ -15,7 +15,23 @@
 | zebra stripes | are neat      |    $1   |
 
 
-Evernote:
+# Notebooks
+| Column Name   |  Data Type    | Details |
+| :-----------: |:-------------:| :----:  |
+|      id       | right-aligned | $1600   |
+| col 2 is      | centered      |   $12   |
+| zebra stripes | are neat      |    $1   |
+
+
+# Tags
+| Column Name   |  Data Type    | Details |
+| :-----------: |:-------------:| :----:  |
+|      id       | right-aligned | $1600   |
+| col 2 is      | centered      |   $12   |
+| zebra stripes | are neat      |    $1   |
+
+
+Evernote MVP's:
  
 * Notes
 * Notebooks
