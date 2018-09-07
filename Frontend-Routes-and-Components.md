@@ -1,5 +1,3 @@
-# Frontend Routes and Components
-
 ### `/`
 The default homepage that offers a login form. There is a Link to the signup form. This will redirect to `/notes` if logged in.
 ***
