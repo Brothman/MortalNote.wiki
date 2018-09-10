@@ -16,7 +16,9 @@
 |      id         |    Integer    | not null, primary key                   |
 |     title       |    String     | not null, unique on notebook_id, index  |
 |    content      |    String     | not null                                |
-|     user_id     |    Integer    | not null, foreign key, index            |
+|  content_plain  |    String     | not null                                |
+|    flag_id      |    Integer    | not null, foreign key                   |
+|    user_id      |    Integer    | not null, foreign key, index            |
 |  notebook_id    |    Integer    | not null, foreign key, index            |
 |   created_at    |    DateTime   | not null                                |
 |   updated_at    |    DateTime   | not null                                |
